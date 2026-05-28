@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 6 - Laundry Login Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="split-container">
+    
+    <!-- Left Side Panel (Illustration) --><!--
+ --> Bleed fix layout spacer comment
+    <div class="illustration-panel">
+      <div class="art-container">
+        <!-- <div class="circle-art"></div> -->
+        <div class="welcome-text">
+          <img src="laundry.jpg" alt="Laundry Icon" class="welcome-icon">
+        </div>
+      </div>
+    </div><!--
+ 
+ --> <!-- Right Side Panel (Login Form) --><!--
+ --><div class="form-panel">
+      <div class="form-container">
+        
+        <!-- Header -->
+        <div class="form-header">
+          <h2>Hello Again</h2>
+          <p>Welcome back! we missed you!</p>
+        </div>
+
+        <!-- Form -->
+        <form action="#" method="POST" onsubmit="event.preventDefault();">
+          
+          <!-- Email Input -->
+          <div class="input-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="name@company.com" required autocomplete="email">
+          </div>
+
+          <!-- Password Input -->
+          <div class="input-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="••••••••" required>
+          </div>
+
+          <!-- Utilities Options -->
+          <div class="form-utils">
+            <!-- <div class="remember-me">
+              <label><input type="checkbox" name="remember"> Remember me</label>
+            </div> -->
+         <div class="forgot-link">
+              <a href="#">Forgot password?</a>
+            </div>
+          </div>
+
+          <!-- CTA Button -->
+          <button type="submit" class="submit-btn">Login</button>
+
+        </form>
+      </div>
+    </div>
+
+  </div>
+    
+</body>
+</html>
